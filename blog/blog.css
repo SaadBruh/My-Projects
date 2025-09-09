@@ -1,0 +1,197 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: #ECE9E6;  /* fallback for old browsers */
+    overflow-x: visible;
+    overflow-y: visible;
+}
+
+.container {
+    width: 75vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.items {
+    display: grid;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-columns: repeat(4,1fr);
+    padding:2rem;
+    gap: 20px;
+}
+
+@media (max-width:1172px) {
+    .items {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+
+@media (max-width:880px) {
+    .items {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+
+@media (max-width:610px) {
+    .items {
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.header_main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.item {
+    box-shadow: 0px 0px 8px 0px;
+    border-radius: 5px;
+}
+
+.item img {
+    border-radius: 5px;
+}
+
+.lower {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.img_container {
+    border-radius: 5px;
+}
+
+.img_container img {
+    border-radius: 5px;
+    transition-property: all;
+    transition-duration: 500ms;
+}
+
+.img_container img:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.title a{
+    display: flex;
+    align-items: start;
+    font-size: 1.2rem;
+    font-weight: 600;
+    list-style: none;
+    text-decoration: none;
+    font-display: none;
+    color: black;
+}
+
+.desc {
+    font-size: 0.86rem;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.atag {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row ;
+    width: 100%;
+}
+.date {
+    font-size: .7rem;
+}
+
+.name{
+    display: inline;
+    font-weight: bold;
+}
+
+.tag {
+     border: 1px solid rgba(0, 0, 0, 0.648);
+    border-radius: 5px; 
+    color: rgba(0, 0, 0, 0.648);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 1.5rem;
+    font-size: .8rem;
+}
+
+.img_container {
+    position: relative;
+    overflow: hidden;
+    height: 10rem;
+}
+
+.img {
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+.motto {
+    text-align: center;
+}
+
+
+.lower_container {
+    display: flex;
+    height: 8rem;
+    align-items: center;
+        padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#trump {
+    overflow: visible;
+    top: 60px;
+}
+
+#raita {
+    overflow: visible;
+    top: 10px;
+}
+
+.title a{
+    transition-property: all;
+    transition-duration: 500ms;
+}
+
+.title a:hover {
+    cursor: pointer;
+    color: blue;
+}
+
+.author .name{
+    transition-property: all;
+    transition-duration: 500ms;
+}
+
+.author .name:hover {
+    cursor: pointer;
+    color: blue;
+}
+

@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+body {
+    background: linear-gradient(90deg, rgba(149, 12, 240, 0.772) 0%, rgb(18, 119, 219) 41%, rgb(0, 200, 255) 100%);
+
+}
+
+.container {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex: wrap;
+ box-shadow: 5px 5px 15px black;
+     width: 100vw;
+    height: 100vh;
+}
+
+
+/* @media (max-width:350px){
+    body{
+        background-color: white;
+    }
+} */
+.box{ 
+    border-radius: 20px;
+    position: relative;
+    animation-duration: 5ms;
+}
+
+.main {
+ padding: 20px;
+ border-radius: 20px;
+ background-color: rgba(1, 42, 53, 0.952);  
+ color: rgb(255, 255, 255);
+ position: relative;
+animation-name: slideUp;
+animation-duration: 500ms;
+animation-timing-function: ease-out;
+ box-shadow: -0px 5px 15px 5px  black;
+}
+
+@keyframes slideUp {
+    from {
+        bottom: -30px;
+        opacity: 0%;
+    }
+    to{
+        bottom: 0px;
+        opacity: 100%;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        top: -30px;
+        opacity: 0%;
+    }
+    to{
+        top: 0px;
+        opacity: 100%;
+    }
+}
+
+
+    h1 {
+    display:flex;
+    justify-content:center; 
+    }
+
+    h2 {
+    display:flex;
+    justify-content:center; 
+    }
+    h3{
+    display: inline;
+    display:flex;
+    justify-content:center;
+    }
+
+.mob {
+        width: 220px;
+        height: 220px;
+    border-radius: 20px;
+    position: relative;
+    animation-name: slideDown;
+    animation-duration: 500ms;
+    animation-timing-function: 500ms;
+     box-shadow: -0px -5px 15px 5px  black;
+    }
+
+.logos {
+        margin: 10px;
+        width: 40px;
+        height: 20px;
+        display: flex;
+        justify-content:center;
+    }
+
+.discord, .youtube, .riot {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    margin-left: 10px;
+    position: relative;
+    transition-property: all;
+    transition-duration: 500ms;
+    left: 60px;
+}
+
+.discord:hover, .youtube:hover, .riot:hover {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+
+.abt {
+    flex-direction: column;
+    align-self: flex-end;
+}
+
+#disc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span {
+    display: none;
+}
